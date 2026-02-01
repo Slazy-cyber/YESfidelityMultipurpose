@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="space-y-4">
           <div className="flex items-center space-x-3">
             <div className="w-10 h-10 bg-green-500 rounded-full"></div>
-            <h3 className="text-white text-xl font-semibold">YES-FIDELITY MULTIPURPOSE</h3>
+            <h3 className="text-white text-xl font-semibold">YES-FIDELITY MULTI RESOURCES</h3>
           </div>
           <p className="text-sm leading-relaxed">
             Your trusted partner in sustainable cleaning, waste management, recyclable materials, and agricultural products.
@@ -76,7 +76,7 @@ const Footer = () => {
       {/* Bottom Bar */}
       <div className="mt-12 pt-8 border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-sm">
-          <p>© 2026 Yes-fidelity multipurpose. All rights reserved.</p>
+          <p>© 2026 Yes-fidelity Multi Resources. All rights reserved.</p>
         </div>
       </div>
     </footer>

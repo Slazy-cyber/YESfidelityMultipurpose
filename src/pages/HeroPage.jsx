@@ -84,21 +84,7 @@ const HeroPage = () => {
                     ))}
                 </div>
 
-                {/* Carousel Controls */}
-                <button
-                    onClick={prevSlide}
-                    className="absolute left-8 z-10 p-3 rounded-full bg-white/80 hover:bg-white text-gray-800 transition"
-                    aria-label="Previous slide"
-                >
-                    <ChevronLeft className="w-6 h-6" />
-                </button>
-                <button
-                    onClick={nextSlide}
-                    className="absolute right-8 z-10 p-3 rounded-full bg-white/80 hover:bg-white text-gray-800 transition"
-                    aria-label="Next slide"
-                >
-                    <ChevronRight className="w-6 h-6" />
-                </button>
+
 
                 {/* Dots Indicator */}
                 <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-2 z-10">
@@ -115,11 +101,11 @@ const HeroPage = () => {
 
                 {/* Content Overlay */}
                 <div className="relative z-10 max-w-4xl mx-auto px-8 text-center text-white">
-                    <h1 className="text-4xl md:text-5xl font-bold mb-8">
-                        YES-FIDELITY MULTIPURPOSE
+                    <h1 className="text-2xl md:text-3xl font-bold mb-8">
+                        YES-FIDELITY MULTIRESOURCES CONCEPT LTD<br />
                         Sustainable Solutions for a Better Tomorrow
                     </h1>
-                    <p className="text-lg md:text-xl mb-12 text-gray-100">
+                    <p className="text-sm md:text-lg mb-12 text-gray-100">
                         Our company provides sustainable agricultural solutions, encompassing the production, supply, and distribution of processed and unprocessed products . We also specialize in buying and selling recyclable materials like plastics, paper, cartons, and metals. Additionally, our comprehensive cleaning services ensure hygienic, organized, and safe environments for homes and offices through efficient, tailored residential and corporate solutions.
                     </p>
                     <div  className="flex flex-col sm:flex-row gap-4 justify-center items-center">

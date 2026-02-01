@@ -13,7 +13,7 @@ const Navbar = () => {
                 <div className="flex flex-wrap items-center justify-between max-w-7xl px-4 mx-auto">
                     <Link to="/" className="flex items-center">
                         <img src="yes-image.jpg" className="h-6 mr-3 sm:h-9" alt="Landwind Logo" />
-                        <span className="self-center text-xl font-semibold whitespace-nowrap text-green-600 dark:text-green-400">Yes-Fidelity-Multipurpose</span>
+                        <span className="self-center text-xl font-semibold whitespace-nowrap text-green-600 dark:text-green-400">Yes-Fidelity-MULTIRESOURCES</span>
                     </Link>
                     <div className="flex items-center lg:order-2">
                         <div className="hidden mt-2 mr-4 sm:inline-block">
